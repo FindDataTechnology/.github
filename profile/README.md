@@ -12,7 +12,7 @@ Full catalogue: **[finddatatech.cloud/domains](https://www.finddatatech.cloud/do
 
 ## 平台支柱
 
-### 壹座 · Base / Platform
+### 壹座 · Base
 
 开源的执行底座，让用户构建自己的 Harness——本地优先、可自托管。
 
