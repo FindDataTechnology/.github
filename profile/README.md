@@ -1,59 +1,57 @@
-# FindData
+# 寻数 · FindData
 
-**An open substrate for AI work — any harness, your machines.**
+**让个人和组织从现在开始构建自己的多智能体协同体系。**
 
-FindData is organized into five product lines, from one workbench you run yourself to a myriad of stars.
-Each line has one canonical identity sentence. The complete, always-current repo catalogue lives at
-**[finddatatech.cloud/repos](https://www.finddatatech.cloud/repos)** — this page indexes by line and points there
-for the full list, so it does not go stale.
+We build the infrastructure, methodology and AI-native domain solutions that let people and organizations build their own multi-agent collaboration systems.
 
----
+> 下一代软件，不是让人去操作的工具，而是人拥有的一套智能体体系。
 
-## Base (寻数·壹座)
-
-> The full-featured agent workbench — compose, manage, iterate, and share your AI work on web, desktop, and private deployment.
->
-> 功能完备的智能体工作台——在网页、桌面与私有部署中组合、管理、迭代并分享你的 AI 工作。
-
-Representative repos: [platform](https://github.com/FindDataTechnology/platform) · [fd-bot](https://github.com/FindDataTechnology/fd-bot) · [fd-memory](https://github.com/FindDataTechnology/fd-memory)
-Line page: [https://www.finddatatech.cloud/products/base](https://www.finddatatech.cloud/products/base)
-
-## Lex (寻数·识律)
-
-> Law made understandable — for practitioners and the public alike.
->
-> 让法律变得可理解——既为从业者，也为公众。
-
-Representative repos: [fd-lex](https://github.com/FindDataTechnology/fd-lex) · [law-bench-internal](https://github.com/FindDataTechnology/law-bench-internal) · [fd-shilun](https://github.com/FindDataTechnology/fd-shilun)
-Line page: [https://www.finddatatech.cloud/products/lex](https://www.finddatatech.cloud/products/lex)
-
-## Wire (寻数·柏讯)
-
-> Wire turns open data into dependable, metered data capabilities for applications and agents.
->
-> 柏讯把开放数据变成应用与智能体可稳定调用、可计量的数据能力。
-
-Representative repos: [fd-wire](https://github.com/FindDataTechnology/fd-wire) · [fd-open-data-mcp](https://github.com/FindDataTechnology/fd-open-data-mcp) · [fd-daas-mcp](https://github.com/FindDataTechnology/fd-daas-mcp) · [fd-open-data-protocol](https://github.com/FindDataTechnology/fd-open-data-protocol)
-Line page: [https://www.finddatatech.cloud/products/wire](https://www.finddatatech.cloud/products/wire)
-
-## Facet (寻数·谦面)
-
-> The open, harness-agnostic execution substrate — skills, memory, and capability domains on machines you choose.
->
-> 开放、与框架无关的执行底座——技能、记忆与能力域运行在你选择的机器上。
-
-Representative repos: [facet-ops-mcp](https://github.com/FindDataTechnology/facet-ops-mcp)
-Line page: [https://www.finddatatech.cloud/products/facet](https://www.finddatatech.cloud/products/facet)
-
-## Constellation (寻数·萬星)
-
-> People connected through their agents — resident, reachable, metered services.
->
-> 以智能体相连的人——常驻、可达、可计量的服务。
-
-Representative repos: [fd-wanxing](https://github.com/FindDataTechnology/fd-wanxing) · [fd-vertical-packs](https://github.com/FindDataTechnology/fd-vertical-packs)
-Line page: [https://www.finddatatech.cloud/products/constellation](https://www.finddatatech.cloud/products/constellation)
+Full catalogue: **[finddatatech.cloud/domains](https://www.finddatatech.cloud/domains)** · [all repositories](https://github.com/orgs/FindDataTechnology/repositories)
 
 ---
 
-**Full repo list:** [github.com/orgs/FindDataTechnology/repositories](https://github.com/orgs/FindDataTechnology/repositories) · [finddatatech.cloud/repos](https://www.finddatatech.cloud/repos)
+## 平台支柱
+
+### 壹座 · Base / Platform
+
+开源的执行底座，让用户构建自己的 Harness——本地优先、可自托管。
+
+Representative repos: [platform](https://github.com/FindDataTechnology/platform) · [fd-memory](https://github.com/FindDataTechnology/fd-memory) · [fd-bot](https://github.com/FindDataTechnology/fd-bot)
+
+### 千面 · FACET
+
+Multi-Harness 与多智能体协同基础设施，也是 AI-native 领域解决方案的底座。
+
+Representative repos: [facet](https://github.com/FindDataTechnology/facet) · [facet-ops-mcp](https://github.com/FindDataTechnology/facet-ops-mcp)
+
+### Tide
+
+跑在千面之上的核心 Coding 旗舰：**Multi-Harness × BDD Coding，重新定义编程**。
+
+Representative repos: [facet-tide](https://github.com/FindDataTechnology/facet-tide)
+
+### 万星 · Constellation
+
+Agent 云端部署、运行与交互平台：让 Agent 上线成为服务，并能与人和其它 Agent 协作。
+
+Representative repos: [fd-wanxing](https://github.com/FindDataTechnology/fd-wanxing) · [wanxing-ops-mcp](https://github.com/FindDataTechnology/wanxing-ops-mcp) · [sub2api](https://github.com/FindDataTechnology/sub2api)
+
+---
+
+## 领域解决方案
+
+AI-native 领域解决方案按**业务问题**组织，而不是按内部产品线组织。Every solution page follows the same eight-part structure: value → problem → AI-native approach → runnable entry → verifiable evidence → open source & code → status & boundaries → related solutions.
+
+- **交易与投研** — 投资研究、证券交易研究、量化与模拟盘
+- **数据资产** — 数据本体、数据流与可计量数据能力
+- **ERP 与运营** — 账本内核、对账前哨、行业模板与店面（不是单体 ERP）
+- **法律与治理** — 识律、法律工作台、基准与政务文本
+- **营销与增长** — 内容、分发与增长方案
+- **教育与内容** — 启材、视频创作与学习方案
+- **协同与社交** — 严肃社交与承诺市场
+
+Full domain-solution catalogue with real demos and verifiable evidence: **[finddatatech.cloud/domains](https://www.finddatatech.cloud/domains)**
+
+---
+
+**Website:** [finddatatech.cloud](https://www.finddatatech.cloud) · **Repos:** [github.com/orgs/FindDataTechnology/repositories](https://github.com/orgs/FindDataTechnology/repositories)
