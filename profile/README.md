@@ -24,7 +24,7 @@ Multi-Harness 与多智能体协同基础设施，也是 AI-native 领域解决�
 
 Representative repos: [facet](https://github.com/FindDataTechnology/facet) · [facet-ops-mcp](https://github.com/FindDataTechnology/facet-ops-mcp)
 
-### Tide
+### 潮汐 · Tide
 
 跑在千面之上的核心 Coding 旗舰：**Multi-Harness × BDD Coding，重新定义编程**。
 
@@ -35,6 +35,18 @@ Representative repos: [facet-tide](https://github.com/FindDataTechnology/facet-t
 Agent 云端部署、运行与交互平台：让 Agent 上线成为服务，并能与人和其它 Agent 协作。
 
 Representative repos: [fd-wanxing](https://github.com/FindDataTechnology/fd-wanxing) · [wanxing-ops-mcp](https://github.com/FindDataTechnology/wanxing-ops-mcp) · [sub2api](https://github.com/FindDataTechnology/sub2api)
+
+---
+
+## 星研 · Xingyan
+
+星研是寻数科技的对外研究与知识线，以可溯源、双语成对、AI 可读的内容，把方法、证据与产品实践公开出来：
+
+- **学院 · Academy** — 从第一次上手到集群编排的实操课程
+- **内参 · Briefings** — 研究产出、方法论与行业观察
+- **研究 · Research** — 论文、案例研究与评测报告
+
+Read the latest at **[finddatatech.cloud/research](https://www.finddatatech.cloud/research)** · [简体中文](https://www.finddatatech.cloud/zh/research/)
 
 ---
 
